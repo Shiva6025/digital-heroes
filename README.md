@@ -58,4 +58,4 @@ Digital Heroes is a premium, subscription-driven web application that combines g
 - **Mobile App**: Structure optimized for future React Native/Flutter integration.
 
 ---
-Built with ❤️ by Digital Heroes.
+Built with ❤️ by Shiva Krishna.
